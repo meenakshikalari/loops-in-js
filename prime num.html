@@ -1,0 +1,56 @@
+
+<!-- 12.Find given number is prime or not -->
+
+<html>
+    <head>
+        <title>primr numbers</title>
+    </head>
+    <body>
+        <h1>prime number</h1>
+        <script>
+            //print the prime nubers from 1 to 100
+         /*    n=parseInt(prompt("enter ur number limit: "))
+            for(let i=2;i<=n;i++)
+        {
+            c=0;
+            for(j=1;j<=i;j++)
+        {
+            if(i%j==0)
+        {
+            c++
+        }
+        }
+        if(c==2){
+            console.log(i)
+           
+        }
+        } */
+
+        //the given number is prime or not
+       let n=parseInt(prompt("enter ur number"));
+       let isPrime=true//assume n is prime
+      
+       if(n<=1)
+       {
+        console.log("it is not a prime number")
+        isPrime=false
+      }
+      else{
+        for(let i=2;i<=Math.sqrt(n);i++)
+      {
+        if(n%i==0){
+            isPrime=false;
+            break;
+        }
+      }
+        //output 
+      if(isPrime){
+        console.log(`${n} is prime number`)
+      }
+        else{
+            console.log("it is not a prime number")
+        }
+    }
+        </script>
+    </body>
+</html>
